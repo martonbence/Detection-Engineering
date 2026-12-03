@@ -66,11 +66,11 @@
 #
 # Resolved against Python 3.11 (the version both workflows set up).
 
-pyyaml==6.0.3
+pyyaml==6.0.4
 jsonschema==4.26.0
-sigma-cli==3.1.0
-pySigma==1.5.1
+sigma-cli==4.0.1
+pySigma==2.1.2
 pyparsing==3.3.3
-pysigma-backend-splunk==2.1.0
+pysigma-backend-splunk==3.0.1
 requests==2.34.2
 diskcache==5.6.3
